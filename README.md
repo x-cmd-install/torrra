@@ -48,12 +48,12 @@ Total: **11,300** lines of code across **74** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 7 | 0 | 2 | 1 |
-| last60d | 2026-10-04 | 3 | 16 | 7 | 0 | 3 | 12 |
-| 90d | 2026-09-04 | 3 | 22 | 7 | 2 | 3 | 19 |
-| last180d | 2026-06-06 | 14 | 83 | 7 | 8 | 3 | 85 |
-| 360d | 2025-12-08 | 17 | 131 | 7 | 16 | 3 | 113 |
-| last720d | 2024-12-13 | 57 | 291 | 8 | 63 | 3 | 417 |
+| 30d | 2026-11-04 | 0 | 0 | 7 | 0 | 2 | 0 |
+| last60d | 2026-10-05 | 3 | 13 | 7 | 0 | 3 | 0 |
+| 90d | 2026-09-05 | 3 | 22 | 7 | 2 | 3 | 0 |
+| last180d | 2026-06-07 | 14 | 83 | 7 | 8 | 3 | 0 |
+| 360d | 2025-12-09 | 17 | 131 | 7 | 16 | 3 | 0 |
+| last720d | 2024-12-14 | 57 | 291 | 8 | 63 | 3 | 417 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for torrra lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:21:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:37:47Z._
