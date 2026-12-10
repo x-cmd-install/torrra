@@ -38,7 +38,7 @@ Total: **11,300** lines of code across **74** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,244 · **Forks**: 76 · **Open issues**: 66 · **Contributors**: 15
+- **Stars**: 1,245 · **Forks**: 76 · **Open issues**: 66 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **11,300** lines of code across **74** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-10 | 2 | 8 | 7 | 0 | 3 | 12 |
-| 90d | 2026-09-10 | 3 | 16 | 7 | 1 | 3 | 19 |
-| last180d | 2026-06-12 | 14 | 83 | 7 | 8 | 3 | 85 |
-| 360d | 2025-12-14 | 17 | 131 | 7 | 16 | 3 | 110 |
-| last720d | 2024-12-19 | 57 | 291 | 8 | 63 | 3 | 417 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-11 | 2 | 8 | 7 | 0 | 3 | 12 |
+| 90d | 2026-09-11 | 3 | 16 | 7 | 1 | 3 | 19 |
+| last180d | 2026-06-13 | 14 | 83 | 7 | 7 | 3 | 85 |
+| 360d | 2025-12-15 | 17 | 123 | 7 | 16 | 3 | 110 |
+| last720d | 2024-12-20 | 57 | 291 | 8 | 63 | 3 | 417 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for torrra lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:14:51Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:39:54Z._
