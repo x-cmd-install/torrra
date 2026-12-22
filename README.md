@@ -48,12 +48,12 @@ Total: **11,300** lines of code across **74** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-22 | 2 | 8 | 7 | 0 | 3 | 12 |
-| 90d | 2026-09-22 | 3 | 16 | 7 | 0 | 3 | 19 |
-| last180d | 2026-06-24 | 14 | 83 | 7 | 7 | 3 | 85 |
-| 360d | 2025-12-26 | 17 | 116 | 7 | 14 | 3 | 110 |
-| last720d | 2024-12-31 | 57 | 291 | 8 | 63 | 3 | 417 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-23 | 2 | 8 | 7 | 0 | 3 | 12 |
+| 90d | 2026-09-23 | 3 | 16 | 7 | 0 | 3 | 19 |
+| last180d | 2026-06-25 | 14 | 83 | 7 | 7 | 3 | 85 |
+| 360d | 2025-12-27 | 17 | 116 | 7 | 14 | 3 | 110 |
+| last720d | 2025-01-01 | 57 | 291 | 8 | 63 | 3 | 417 |
 
 ## Release assets
 
@@ -62,6 +62,14 @@ Total: **11,300** lines of code across **74** files in the top 5 languages.
 | [torrra_v2.6.1_linux_x86_64](https://github.com/stabldev/torrra/releases/download/v2.6.1/torrra_v2.6.1_linux_x86_64) | 43.2 MiB | `native/linux/x64` |
 | [torrra_v2.6.1_macos_arm64](https://github.com/stabldev/torrra/releases/download/v2.6.1/torrra_v2.6.1_macos_arm64) | 22.0 MiB | `native/darwin/arm64` |
 | [torrra_v2.6.1_windows_x86_64.exe](https://github.com/stabldev/torrra/releases/download/v2.6.1/torrra_v2.6.1_windows_x86_64.exe) | 23.2 MiB | `native/win/x64` |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/torrra). **4** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.6.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +80,4 @@ Install metadata for torrra lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:40:41Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:26:04Z._
